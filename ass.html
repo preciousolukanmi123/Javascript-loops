@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <h2>Sum Factorial Calculator</h2>
+    <p>Calculates: 1! + 2! + ... + n!</p>
+    
+    <input type="number" id="numInput" placeholder="Enter n">
+    <button onclick="calculateSumFactorial()">Calculate Sum</button>
+    
+    <p id="resultDisplay"></p> -->
+
+    <h2>Factorial Calculator</h2>
+    
+    <input type="number" id="userInput" placeholder="Enter a number">
+    <button onclick="factorial()" id="factorial">Check</button>
+    
+    <p id="display"></p>
+</head>
+<body>
+    <script>
+       
+    function factorial() {
+     let user = Number(document.getElementById("userInput").value);
+     if(user == ""){
+        display.innerHTML = 'please enter a number'
+     } else if (user < 0) {
+        display.innerHTML = `<p>please give a valid number</p>`
+     } else if (user == 0 || user == 1) {
+        display.innerHTML = `<p>The result is 1</p>`
+     }
+     let result = 1
+
+    for (let i = 2; i <= user; i++) {
+        result = result * i;
+    }
+    display.innerHTML = `The factorial is ${result}`;
+    
+}
+    </script>
+</body>
+</html>
